@@ -1,0 +1,70 @@
+# ==========================================
+# INVEST AI V5
+# ==========================================
+
+# Python virtual environments
+.venv*/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+secrets.toml
+*.pem
+*.key
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# Market data
+/data/
+
+# Trained models
+/models/
+*.pt
+*.pth
+*.ckpt
+
+# Experiment and operational results
+/results/
+mlruns/
+mlartifacts/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Logs and runtime files
+/logs/
+*.log
+*.lock
+
+# Local backups and archives
+/backups/
+*.tar.gz
+*.zip
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Test coverage
+.coverage
+htmlcov/

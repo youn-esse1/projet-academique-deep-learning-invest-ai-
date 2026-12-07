@@ -1,0 +1,9 @@
+# Install CPU-only PyTorch separately first (see README), to avoid downloading CUDA.
+numpy>=1.26
+pandas>=2.2
+yfinance>=0.2.40
+streamlit>=1.50
+plotly>=5.20
+matplotlib>=3.8
+pytest>=8.0
+ipykernel>=6.0
